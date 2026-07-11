@@ -27,8 +27,8 @@ To become a disciplined software engineer in 180 days by mastering Java, C++, so
 
 ## Languages
 - Java ☕
-- C++ ⚙️
-- Python 🐍 (Later)
+- C++
+- Python (Later)
 
 ## Motto
 
